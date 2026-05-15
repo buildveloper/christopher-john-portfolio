@@ -7,6 +7,24 @@ import { useState } from "react";
 
 const projects = [
   {
+    title: "LumenForge",
+    description:
+      "All-in-one platform for freelancers and small agencies. Combines project management (Kanban), client portal, invoicing & payments, and AI-powered proposal writing & task suggestions (powered by Groq) into one clean, beautiful app.",
+    tech: ["Next.js", "TypeScript", "Groq AI", "Tailwind", "Supabase/Turso"],
+    link: "https://lumenforge-six.vercel.app/",
+    image: "https://lumenforge-six.vercel.app/og-image.png",
+    gradient: "from-teal-500/30 via-cyan-500/20 to-emerald-500/20",
+  },
+  {
+    title: "VibeOps",
+    description:
+      "AI tool that turns messy daily operations described in plain English into clear, step-by-step automated workflows. Helps small business owners convert chaos and manual work into smart automated systems.",
+    tech: ["Next.js", "Command Code", "SQLite", "Turso"],
+    link: "https://vibeops-two.vercel.app/",
+    image: "https://vibeops-two.vercel.app/og-image.png",
+    gradient: "from-rose-500/30 via-orange-500/20 to-amber-500/20",
+  },
+  {
     title: "Vibe Content Studio",
     description:
       "AI-powered content creation app that turns a simple 'vibe' into high-quality posts for LinkedIn, Twitter, blogs, and more.",
@@ -38,14 +56,6 @@ const projects = [
     tech: ["n8n", "Security", "File Handling", "Audit Trail"],
     link: "https://drive.google.com/file/d/1XTfwAoczt-rKU2fe85DivhqdOpCtkErF/view",
     gradient: "from-sky-500/25 via-blue-500/20 to-indigo-500/25",
-  },
-  {
-    title: "Conversion Content System",
-    description:
-      "Creates and delivers content built specifically to drive conversions, not just views — helping businesses consistently turn readers into leads or customers.",
-    tech: ["AI", "SEO", "Content", "Automation"],
-    link: "https://drive.google.com/drive/folders/1aPKI1rx6oCHjd32y_QCcuVPKG4_GZR4A",
-    gradient: "from-violet-500/25 via-fuchsia-500/20 to-pink-500/25",
   },
 ];
 
